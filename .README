@@ -1,0 +1,153 @@
+todo_project/
+├── manage.py
+├── .env
+├── .env.example
+├── .gitignore
+├── pyproject.toml
+├── README.md
+│
+├── config/
+│   ├── __init__.py
+│   ├── asgi.py
+│   ├── wsgi.py
+│   ├── urls.py
+│   └── settings/
+│       ├── __init__.py
+│       ├── base.py
+│       ├── local.py
+│       ├── production.py
+│       └── test.py
+│
+├── apps/
+│   ├── __init__.py
+│   │
+│   ├── common/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── constants.py
+│   │   ├── permissions.py
+│   │   ├── pagination.py
+│   │   ├── exceptions.py
+│   │   ├── validators.py
+│   │   ├── mixins.py
+│   │   ├── utils.py
+│   │   └── models/
+│   │       ├── __init__.py
+│   │       ├── base.py
+│   │       └── managers.py
+│   │
+│   ├── users/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── admin.py
+│   │   ├── signals.py
+│   │   ├── urls.py
+│   │   ├── models.py
+│   │   ├── selectors.py
+│   │   ├── services.py
+│   │   ├── filters.py
+│   │   ├── permissions.py
+│   │   ├── serializers/
+│   │   │   ├── __init__.py
+│   │   │   ├── auth.py
+│   │   │   └── profile.py
+│   │   ├── api/
+│   │   │   ├── __init__.py
+│   │   │   ├── views_auth.py
+│   │   │   └── views_profile.py
+│   │   └── migrations/
+│   │
+│   ├── tasks/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── admin.py
+│   │   ├── models.py
+│   │   ├── selectors.py
+│   │   ├── services.py
+│   │   ├── filters.py
+│   │   ├── permissions.py
+│   │   ├── signals.py
+│   │   ├── urls.py
+│   │   ├── serializers/
+│   │   │   ├── __init__.py
+│   │   │   ├── task_read.py
+│   │   │   └── task_write.py
+│   │   ├── api/
+│   │   │   ├── __init__.py
+│   │   │   └── views.py
+│   │   └── migrations/
+│   │
+│   ├── categories/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── admin.py
+│   │   ├── models.py
+│   │   ├── selectors.py
+│   │   ├── services.py
+│   │   ├── permissions.py
+│   │   ├── urls.py
+│   │   ├── serializers.py
+│   │   ├── api/
+│   │   │   └── views.py
+│   │   └── migrations/
+│   │
+│   ├── tags/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── admin.py
+│   │   ├── models.py
+│   │   ├── selectors.py
+│   │   ├── services.py
+│   │   ├── permissions.py
+│   │   ├── urls.py
+│   │   ├── serializers.py
+│   │   ├── api/
+│   │   │   └── views.py
+│   │   └── migrations/
+│   │
+│   ├── notifications/
+│   │   ├── __init__.py
+│   │   ├── apps.py
+│   │   ├── admin.py
+│   │   ├── models.py
+│   │   ├── selectors.py
+│   │   ├── services.py
+│   │   ├── tasks.py
+│   │   ├── signals.py
+│   │   ├── serializers.py
+│   │   ├── urls.py
+│   │   ├── api/
+│   │   │   └── views.py
+│   │   └── migrations/
+│   │
+│   └── quotes/
+│       ├── __init__.py
+│       ├── apps.py
+│       ├── admin.py
+│       ├── models.py
+│       ├── selectors.py
+│       ├── services.py
+│       ├── serializers.py
+│       ├── urls.py
+│       ├── api/
+│       │   └── views.py
+│       └── migrations/
+│
+├── templates/
+├── static/
+├── media/
+│
+├── tests/
+│   ├── __init__.py
+│   ├── factories/
+│   ├── users/
+│   ├── tasks/
+│   ├── categories/
+│   ├── tags/
+│   ├── notifications/
+│   └── quotes/
+│
+└── docs/
+    ├── architecture.md
+    ├── api.md
+    └── decisions.md
